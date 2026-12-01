@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T11:44Z",
- "total": 0,
- "last28": 802,
+ "updated": "2026-12-01T02:21Z",
+ "total": 2110,
+ "last28": 795,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1477
+   "count": 1482
   },
   {
    "code": "EG",

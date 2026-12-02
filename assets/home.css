@@ -257,9 +257,12 @@
 @media (max-width:640px){.home .wa-fab{width:52px;height:52px;left:14px;bottom:16px}}
 /* توزيع متوازن لبطاقات المجموعات حسب عددها */
 .colls[data-n="2"],.colls[data-n="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
-.colls[data-n="3"],.colls[data-n="5"],.colls[data-n="6"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.colls[data-n="3"],.colls[data-n="5"],.colls[data-n="6"],.colls[data-n="7"],.colls[data-n="8"],.colls[data-n="9"]{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:980px){.colls[data-n]{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.colls[data-n]{grid-template-columns:minmax(0,1fr)}}
+/* اسم المجموعة في سطر واحد: العنوان يمتد فوق الأغلفة، والأغلفة بجانب «تصفح» */
+@media (min-width:641px){.coll{grid-template-areas:"ic txt txt" "ic go cv"}}
+.coll h3{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* ===== v26: ملاحظات الدكتور ===== */
 /* العنوان: «مشروع تصحيح العلوم وتهذيبها» أبيض سميك، وتحته سطر المؤلف بأصفر واضح أصغر قليلاً */

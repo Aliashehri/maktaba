@@ -253,9 +253,11 @@ def book_page(b, site, lib, base, theme, ver, ex):
 <script type="application/ld+json">
 {ld_json}
 </script>
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/style.css?v={ver}">
-<link rel="stylesheet" href="../assets/home.css?v={ver}">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v={ver[0]}">
+<link rel="stylesheet" href="../assets/home.css?v={ver[1]}">
 {style}<style>{PAGE_CSS.strip()}</style>
 </head>
 <body class="home kb-page">
@@ -314,7 +316,8 @@ def main():
     lib = plain(site.get("title")) or plain(site.get("brandTitle")) or "المكتبة"
     theme = theme_css(site.get("theme"))
     idx = Path("index.html").read_text(encoding="utf-8")
-    m = re.search(r'assets/style\.css\?v=(\d+)', idx); ver = m.group(1) if m else "1"
+    vv = lambda f: (re.search(r'assets/' + f + r'\.css\?v=(\d+)', idx) or [None, '1'])[1]
+    ver = (vv('style'), vv('home'))  # أرقام الإصدار من index.html
     # التصنيفات بنفس ترتيب الموقع، ثم أي تصنيف غير مسجّل، ثم «أخرى»
     cats = [c for c in site.get("categories") or [] if any((b.get("category") or "") == c for b in books)]
     cats += sorted({b.get("category") or "" for b in books} - set(cats) - {""})

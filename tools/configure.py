@@ -91,3 +91,10 @@ if site.get("theme"):
         os.remove(ic); print("✓ أيقونة الآيفون بألوان الهوية: assets/apple-touch-icon.png")
     except Exception as ex:
         print("⚠ تعذّر توليد أيقونة الآيفون:", ex)
+
+# v40: تجهيز التثبيت كتطبيق (الأيقونات و manifest و sw.js ووسوم PWA) — بعد أيقونة الآيفون أعلاه لتكون النهائية
+try:
+    import subprocess, sys as _sys
+    subprocess.run([_sys.executable, str(ROOT / "tools" / "pwa.py")], check=False)
+except Exception as ex:
+    print("⚠ تعذّر تشغيل tools/pwa.py:", ex)

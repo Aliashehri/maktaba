@@ -1,6 +1,6 @@
 # المجموعة العلمية — أ. علي بن عبدالله الشهري
 
-> مكتبة رقمية لتصفّح الكتب وقراءتها — أ. علي بن عبدالله الشهري، فيها ٤٢ كتاباً باللغة العربية.
+> مكتبة رقمية لتصفّح الكتب وقراءتها — أ. علي بن عبدالله الشهري، فيها ٤٥ كتاباً باللغة العربية.
 > تُقرأ الكتب مجاناً على الموقع بتقليب الصفحات؛ ولكل كتاب صفحة فيها بياناته ورابط قراءته.
 
 - الموقع: https://aliashehri.github.io/maktaba/
@@ -12,6 +12,9 @@
 - [هداية آيات](https://aliashehri.github.io/maktaba/kitab/hidayat-ayat.html): القرآن الكريم، ٧١ صفحة
 - [ليدبروا آياته (في رحاب الفهم القرآني)](https://aliashehri.github.io/maktaba/kitab/liyaddabbaru-ayatih.html): القرآن الكريم، ٢١ صفحة
 - [أعظم سورة في القرآن (وقفات مع سورة الفاتحة)](https://aliashehri.github.io/maktaba/kitab/aazam-sura-fi-alquran.html): القرآن الكريم، ٢٧ صفحة
+- [نسائم سورة الإخلاص](https://aliashehri.github.io/maktaba/kitab/nasaim-surat-alikhlas.html): القرآن الكريم، ١٦ صفحة
+- [أهل الله (حياة طيبة)](https://aliashehri.github.io/maktaba/kitab/ahl-allah.html): القرآن الكريم، ٢٣ صفحة
+- [أنوار آية الكرسي (تأملات ودلالات)](https://aliashehri.github.io/maktaba/kitab/anwar-ayat-alkursi.html): القرآن الكريم، ١٨ صفحة
 
 ## الحديث والسيرة
 

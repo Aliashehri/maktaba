@@ -25,12 +25,21 @@
 <meta name="twitter:image" content="https://aliashehri.github.io/maktaba/assets/og.jpg">
 <link rel="canonical" href="https://aliashehri.github.io/maktaba/">
 <!-- SHARE:END -->
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#164e3b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23164e3b'/%3E%3Cpath d='M12 20c7-3 14-2 20 2v26c-6-4-13-5-20-2zM52 20c-7-3-14-2-20 2v26c6-4 13-5 20-2z' fill='%23c6a15b'/%3E%3Cpath d='M32 10l2.2 4.4 4.8.7-3.5 3.4.8 4.8-4.3-2.3-4.3 2.3.8-4.8-3.5-3.4 4.8-.7z' fill='%23f7f3e8'/%3E%3C/svg%3E">
 <script>try{var _t=localStorage.getItem("lib-theme:"+location.pathname.replace(/[^/]*$/,""));if(_t){var _s=document.createElement("style");_s.id="lib-theme";_s.textContent=_t;document.head.appendChild(_s)}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=36">
-<link rel="stylesheet" href="assets/home.css?v=39">
+<link rel="stylesheet" href="assets/style.css?v=41">
+<link rel="stylesheet" href="assets/home.css?v=40">
+<!-- PWA:START (يُولَّد تلقائياً: python3 tools/pwa.py) -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مكتبة الشهري">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})</script>
+<!-- PWA:END -->
 </head>
 <body class="home">
 <div class="datebar" id="today" aria-label="تاريخ اليوم"></div>
@@ -126,6 +135,7 @@
 <section class="sec" id="library" aria-labelledby="libH">
   <div class="wrap">
     <div class="sec-head rv"><div><div class="sec-kicker">الفهرس الكامل</div><h2 id="libH">جميع الكتب</h2><p id="libSub"></p></div></div>
+    <div id="libAnchor" aria-hidden="true"></div>
     <div class="lib-bar" id="libBar">
       <nav class="cats" id="cats" aria-label="تصنيفات الكتب" hidden></nav>
       <label class="sortbox"><span class="sr">ترتيب الكتب</span>
@@ -140,8 +150,8 @@
 <style>#shelf>noscript{display:block;grid-column:1/-1}.seo-ns{line-height:1.9}.seo-ns h2{font-family:var(--display);color:var(--emerald);margin:0 0 6px}.seo-ns h3{color:var(--gold);margin:22px 0 6px;font-size:18px}.seo-ns ul{margin:0;padding-inline-start:22px}.seo-ns a{color:var(--ink)}</style>
 <section class="seo-ns" aria-label="قائمة الكتب">
 <h2>المجموعة العلمية — أ. علي بن عبدالله الشهري</h2>
-<p>مكتبة رقمية لتصفّح الكتب وقراءتها: ٤٢ كتاباً تُقرأ مجاناً بتقليب الصفحات على الجوال والكمبيوتر.</p>
-<h3>القرآن الكريم</h3><ul><li><a href="kitab/lataif-ayat.html">لطائف آيات</a></li><li><a href="kitab/min-qasas-alquran.html">من قصص القرآن</a></li><li><a href="kitab/hidayat-ayat.html">هداية آيات</a></li><li><a href="kitab/liyaddabbaru-ayatih.html">ليدبروا آياته (في رحاب الفهم القرآني)</a></li><li><a href="kitab/aazam-sura-fi-alquran.html">أعظم سورة في القرآن (وقفات مع سورة الفاتحة)</a></li></ul>
+<p>مكتبة رقمية لتصفّح الكتب وقراءتها: ٤٥ كتاباً تُقرأ مجاناً بتقليب الصفحات على الجوال والكمبيوتر.</p>
+<h3>القرآن الكريم</h3><ul><li><a href="kitab/lataif-ayat.html">لطائف آيات</a></li><li><a href="kitab/min-qasas-alquran.html">من قصص القرآن</a></li><li><a href="kitab/hidayat-ayat.html">هداية آيات</a></li><li><a href="kitab/liyaddabbaru-ayatih.html">ليدبروا آياته (في رحاب الفهم القرآني)</a></li><li><a href="kitab/aazam-sura-fi-alquran.html">أعظم سورة في القرآن (وقفات مع سورة الفاتحة)</a></li><li><a href="kitab/nasaim-surat-alikhlas.html">نسائم سورة الإخلاص</a></li><li><a href="kitab/ahl-allah.html">أهل الله (حياة طيبة)</a></li><li><a href="kitab/anwar-ayat-alkursi.html">أنوار آية الكرسي (تأملات ودلالات)</a></li></ul>
 <h3>الحديث والسيرة</h3><ul><li><a href="kitab/nabi-alrahma.html">نبيّ الرَّحمة محمد ﷺ</a></li><li><a href="kitab/khutab-aljalal.html">الخطب الجلل</a></li><li><a href="kitab/ahadith-sunan-altirmidhi.html">أحاديث من سنن الترمذي</a></li><li><a href="kitab/sirat-sahabi.html">سيرة صحابي</a></li></ul>
 <h3>العقيدة والإيمان</h3><ul><li><a href="kitab/mukhtasar-alwasitiya.html">المختصر من شرح العقيدة الواسطية</a></li><li><a href="kitab/bida-alam.html">بِدَع العام</a></li><li><a href="kitab/dar-albawar.html">دار البوار</a></li><li><a href="kitab/dar-alsalam.html">دار السلام</a></li><li><a href="kitab/altawheed.html">التوحيد</a></li><li><a href="kitab/khasais-manhaj-ahl-alsunna.html">خصائص وسِمات منهج أهل السنة والجماعة</a></li><li><a href="kitab/alsaa-washratuha.html">الساعة وأشراطها</a></li><li><a href="kitab/fatawa-aqeedah.html">فتاوى كبار العلماء في العقيدة</a></li></ul>
 <h3>الفقه والفتاوى</h3><ul><li><a href="kitab/ahkam-sujud-alsahw.html">أحكام سجود السهو</a></li><li><a href="kitab/masail-altahara.html">مسائل في الطهارة</a></li><li><a href="kitab/masail-alsalat.html">مسائل في الصلاة</a></li><li><a href="kitab/fatawa-alshaykhayn.html">من فتاوى الشيخين (ابن باز - ابن عثيمين)</a></li><li><a href="kitab/masail-alsiyam.html">مسائل في الصيام</a></li><li><a href="kitab/masail-alhajj.html">مسائل في الحجّ</a></li><li><a href="kitab/alqawaid-alfiqhiya.html">القواعد الفقهية الكبرى</a></li><li><a href="kitab/masail-alzakat.html">مسائل في الزكاة</a></li><li><a href="kitab/fiqhiyyat.html">فقهيات</a></li><li><a href="kitab/salat-almusafir.html">فتاوى صلاة المسافر</a></li></ul>
@@ -173,7 +183,7 @@
   <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.3.65 4.45 1.8 6.28L4 29l7.97-1.76a12.1 12.1 0 0 0 4.07.7C22.66 27.94 28 22.6 28 15.97 28 9.36 22.66 3 16.04 3Zm0 22.6c-1.3 0-2.56-.25-3.72-.73l-.27-.11-4.73 1.04 1.06-4.55-.18-.29a9.6 9.6 0 0 1-1.6-5.3c0-5.3 4.04-9.97 9.44-9.97 5.32 0 9.6 4.47 9.6 9.97 0 5.42-4.28 9.94-9.6 9.94Zm5.3-7.2c-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.66.15-.19.29-.75.95-.92 1.14-.17.2-.34.22-.63.08-.29-.15-1.22-.45-2.33-1.43-.86-.77-1.44-1.71-1.61-2-.17-.3-.02-.45.13-.6.13-.13.29-.34.44-.51.14-.17.19-.29.29-.49.1-.2.05-.37-.03-.51-.07-.15-.65-1.57-.9-2.15-.23-.56-.47-.49-.65-.5h-.56c-.2 0-.51.08-.78.37-.27.29-1.02 1-1.02 2.43s1.05 2.82 1.2 3.02c.14.2 2.06 3.14 5 4.4.7.3 1.24.48 1.67.62.7.22 1.34.19 1.84.12.56-.08 1.72-.7 1.97-1.38.24-.68.24-1.26.17-1.38-.07-.12-.27-.2-.56-.34Z"/></svg>
   <span class="wa-tip">تواصل معنا</span>
 </a>
-<script src="assets/common.js?v=36"></script>
+<script src="assets/common.js?v=40"></script>
 <script>
 (async function () {
   const { loadLibrary, readerUrl, ar, plural, store, en, track, hits, bookPath } = window.Lib;
@@ -261,10 +271,12 @@
   }
 
   // ===== بطاقة الكتاب =====
-  // شارة «جديد»: كتاب أُضيف بعد إطلاق المكتبة (preparedDate) وخلال آخر site.newDays يوماً (الافتراضي 30)
+  // شارة «جديد»: كتاب أُضيف بعد إطلاق المكتبة (preparedDate) وخلال آخر site.newDays يوماً (الافتراضي 30)، ومن تاريخ site.newSince فما بعد إن وُجد
   const DAY = 86400000, newDays = Number.isFinite(+site.newDays) ? +site.newDays : 30;
   const isNew = (b) => { const t = Date.parse(b.added || ""); if (isNaN(t) || newDays <= 0) return false;
-    if (site.preparedDate && (b.added || "") <= site.preparedDate) return false; return Date.now() - t < (newDays + 1) * DAY; };
+    if (site.preparedDate && (b.added || "") <= site.preparedDate) return false;
+    if (site.newSince && (b.added || "") < site.newSince) return false; // site.newSince: الشارة لآخر دفعة فقط
+    return Date.now() - t < (newDays + 1) * DAY; };
   function card(b) {
     const a = el("a", "card"); a.href = readerUrl(b); a.dataset.path = bookPath(b);
     const fr = el("div", "frame"), cv = el("div", "cv"); coverInto(cv, b); fr.appendChild(cv);
@@ -342,10 +354,17 @@
     const nav = $("cats"); nav.hidden = false;
     const mk = (label, val, n) => {
       const c = el("button", "chip" + (val === curCat ? " on" : ""), label); c.type = "button"; c.dataset.val = val;
-      c.appendChild(el("small", "", ar(n))); c.onclick = () => setCat(val); nav.appendChild(c);
+      c.appendChild(el("small", "", ar(n))); c.onclick = () => keepBar(() => setCat(val)); nav.appendChild(c);
     };
     mk("الكل", "", books.length);
     cats.forEach((c) => mk(c, c, inCat(c).length));
+  }
+  // أزرار التصنيفات: تبقى الشاشة ثابتة وشريط التصنيفات في مكانه، وإذا كان مثبّتاً أعلى الشاشة تبدأ الكتب تحته مباشرة
+  function keepBar(fn) {
+    const anc = $("libAnchor"), tbH = $("topbar").offsetHeight, a0 = anc.getBoundingClientRect().top;
+    fn();
+    const want = Math.max(a0, tbH), d = anc.getBoundingClientRect().top - want;
+    if (Math.abs(d) > 1) window.scrollTo({ top: scrollY + d, behavior: "auto" });
   }
   function setCat(v) {
     curCat = v;
@@ -419,11 +438,14 @@
       countUp($("stVisitors"), total); $("stVisitorsW").textContent = plural(total, "visitor");
       const last = Math.min(total, Math.max(n28 || 0, (st && st.last28) || 0));
       if (last) { $("st28Box").hidden = false; countUp($("st28"), last); $("st28W").textContent = plural(last, "visitor"); }
-      const list = (st && Array.isArray(st.countries) ? st.countries : []).filter((c) => c && c.code && c.count > 0);
+      const ARAB = new Set(["SA","AE","KW","QA","BH","OM","YE","IQ","SY","JO","LB","PS","EG","SD","LY","TN","DZ","MA","MR","SO","DJ","KM"]);
+      const arabOnly = !!site.statsArabOnly;
+      const list = (st && Array.isArray(st.countries) ? st.countries : []).filter((c) => c && c.code && c.count > 0 && (!arabOnly || ARAB.has(String(c.code).toUpperCase())));
+      if (arabOnly) { const sub = document.querySelector("#stCountryBox .st-sub"); if (sub) sub.hidden = true; }
       if (!list.length) return;
       let names; try { names = new Intl.DisplayNames(["ar"], { type: "region" }); } catch (e) {}
       const sum = list.reduce((a, c) => a + c.count, 0);
-      $("stCountries").textContent = en(list.length); $("stCountriesW").textContent = plural(list.length, "country"); $("stCountriesChip").hidden = false;
+      $("stCountries").textContent = en(list.length); $("stCountriesW").textContent = plural(list.length, "country") + (arabOnly ? " عربية" : ""); $("stCountriesChip").hidden = false;
       const ul = $("stCountryList");
       list.sort((a, b) => b.count - a.count).slice(0, 6).forEach((c, i) => {
         const li = document.createElement("li");

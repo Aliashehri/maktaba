@@ -23,7 +23,9 @@
    "accent": "#C9A961",
    "bg": "#F6F1E7",
    "ink": "#2B2419"
-  }
+  },
+  "newSince": "2026-12-02",
+  "statsArabOnly": true
  },
  "books": [
   {
@@ -446,6 +448,36 @@
    "date": "2026-11-03",
    "added": "2026-11-05",
    "category": "الحديث والسيرة"
+  },
+  {
+   "id": "nasaim-surat-alikhlas",
+   "title": "نسائم سورة الإخلاص",
+   "file": "books/nasaim-surat-alikhlas.pdf",
+   "cover": "covers/nasaim-surat-alikhlas.jpg",
+   "pages": 16,
+   "date": "2026-12-02",
+   "added": "2026-12-02",
+   "category": "القرآن الكريم"
+  },
+  {
+   "id": "ahl-allah",
+   "title": "أهل الله (حياة طيبة)",
+   "file": "books/ahl-allah.pdf",
+   "cover": "covers/ahl-allah.jpg",
+   "pages": 23,
+   "date": "2026-12-02",
+   "added": "2026-12-02",
+   "category": "القرآن الكريم"
+  },
+  {
+   "id": "anwar-ayat-alkursi",
+   "title": "أنوار آية الكرسي (تأملات ودلالات)",
+   "file": "books/anwar-ayat-alkursi.pdf",
+   "cover": "covers/anwar-ayat-alkursi.jpg",
+   "pages": 18,
+   "date": "2026-12-02",
+   "added": "2026-12-02",
+   "category": "القرآن الكريم"
   }
  ]
 }

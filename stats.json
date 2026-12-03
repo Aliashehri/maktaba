@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T17:30Z",
- "total": 2132,
- "last28": 805,
+ "updated": "2026-12-03T19:34Z",
+ "total": 2141,
+ "last28": 761,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1491
+   "count": 1496
   },
   {
    "code": "EG",
@@ -16,7 +16,7 @@
   {
    "code": "ID",
    "name": "Indonesia",
-   "count": 86
+   "count": 90
   },
   {
    "code": "DZ",

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T10:17Z",
- "total": 2144,
- "last28": 745,
+ "updated": "2026-12-04T19:44Z",
+ "total": 2148,
+ "last28": 749,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1498
+   "count": 1501
   },
   {
    "code": "EG",
@@ -99,6 +99,11 @@
    "count": 10
   },
   {
+   "code": "BE",
+   "name": "Belgium",
+   "count": 8
+  },
+  {
    "code": "FR",
    "name": "France",
    "count": 8
@@ -117,11 +122,6 @@
    "code": "SO",
    "name": "Somalia",
    "count": 8
-  },
-  {
-   "code": "BE",
-   "name": "Belgium",
-   "count": 7
   },
   {
    "code": "JO",

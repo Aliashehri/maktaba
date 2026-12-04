@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T19:34Z",
- "total": 2141,
- "last28": 761,
+ "updated": "2026-12-04T10:17Z",
+ "total": 2144,
+ "last28": 745,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1496
+   "count": 1498
   },
   {
    "code": "EG",
@@ -124,6 +124,11 @@
    "count": 7
   },
   {
+   "code": "JO",
+   "name": "Hashemite Kingdom of Jordan",
+   "count": 6
+  },
+  {
    "code": "PK",
    "name": "Pakistan",
    "count": 6
@@ -137,11 +142,6 @@
    "code": "PS",
    "name": "Palestine",
    "count": 6
-  },
-  {
-   "code": "JO",
-   "name": "Hashemite Kingdom of Jordan",
-   "count": 5
   },
   {
    "code": "LB",

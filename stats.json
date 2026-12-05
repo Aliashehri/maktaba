@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T02:28Z",
- "total": 2152,
- "last28": 730,
+ "updated": "2026-12-05T12:05Z",
+ "total": 2159,
+ "last28": 737,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1505
+   "count": 1506
   },
   {
    "code": "EG",
@@ -109,6 +109,11 @@
    "count": 8
   },
   {
+   "code": "GB",
+   "name": "United Kingdom",
+   "count": 8
+  },
+  {
    "code": "ML",
    "name": "Mali",
    "count": 8
@@ -124,13 +129,13 @@
    "count": 8
   },
   {
-   "code": "JO",
-   "name": "Hashemite Kingdom of Jordan",
-   "count": 6
-  },
-  {
    "code": "PK",
    "name": "Pakistan",
+   "count": 7
+  },
+  {
+   "code": "JO",
+   "name": "Hashemite Kingdom of Jordan",
    "count": 6
   },
   {
@@ -171,11 +176,6 @@
   {
    "code": "CG",
    "name": "Congo Republic",
-   "count": 3
-  },
-  {
-   "code": "GB",
-   "name": "United Kingdom",
    "count": 3
   },
   {

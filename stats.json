@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T00:36Z",
- "total": 2252,
- "last28": 285,
+ "updated": "2026-12-19T13:18Z",
+ "total": 2253,
+ "last28": 286,
  "countries": [
   {
    "code": "SA",
@@ -36,7 +36,7 @@
   {
    "code": "US",
    "name": "United States",
-   "count": 29
+   "count": 30
   },
   {
    "code": "AF",

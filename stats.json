@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T13:27Z",
- "total": 2256,
- "last28": 271,
+ "updated": "2026-12-20T22:29Z",
+ "total": 2259,
+ "last28": 274,
  "countries": [
   {
    "code": "SA",
@@ -16,7 +16,7 @@
   {
    "code": "ID",
    "name": "Indonesia",
-   "count": 93
+   "count": 96
   },
   {
    "code": "DZ",
